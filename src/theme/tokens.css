@@ -1,0 +1,52 @@
+:root {
+  /* INFERNAPE by SabrWare
+     © 2026 SabrWare. All rights reserved. */
+
+  /* Shared brand */
+  --brand-name: "INFERNAPE";
+  --brand-company: "SabrWare";
+  --brand-copyright: "© 2026 SabrWare. All rights reserved.";
+
+  /* Shared layout primitives */
+  --radius-panel: 20px;
+  --radius-control: 12px;
+  --blur-glass: 24px;
+  --opacity-glass: 0.72;
+  --transition-standard: 220ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+/* Dark Mode - Palette 1: Crimson Ember & Carbon Graphite */
+[data-theme="dark"] {
+  --color-bg-base: #111114;
+  --color-bg-elevated: #18181d;
+  --color-surface-glass: rgba(28, 28, 34, 0.72);
+  --color-surface-glass-strong: rgba(36, 36, 44, 0.84);
+  --color-border-glass: rgba(255, 92, 92, 0.18);
+  --color-text-primary: #f5f2f2;
+  --color-text-secondary: #b8b0b0;
+  --color-text-muted: #8c8484;
+  --color-accent-primary: #ff3b4e;
+  --color-accent-secondary: #ff7a1a;
+  --color-accent-glow: rgba(255, 59, 78, 0.45);
+  --color-accent-glow-soft: rgba(255, 122, 26, 0.28);
+  --shadow-glass: 0 12px 40px rgba(0, 0, 0, 0.45);
+  --shadow-glow: 0 0 0 1px rgba(255, 59, 78, 0.18), 0 0 32px rgba(255, 59, 78, 0.2);
+}
+
+/* Light Mode - Palette 5: Alabaster & Arctic Cyan */
+[data-theme="light"] {
+  --color-bg-base: #f5f7fa;
+  --color-bg-elevated: #ffffff;
+  --color-surface-glass: rgba(255, 255, 255, 0.72);
+  --color-surface-glass-strong: rgba(255, 255, 255, 0.86);
+  --color-border-glass: rgba(56, 189, 248, 0.24);
+  --color-text-primary: #182230;
+  --color-text-secondary: #4b6075;
+  --color-text-muted: #6d8196;
+  --color-accent-primary: #38bdf8;
+  --color-accent-secondary: #2563eb;
+  --color-accent-glow: rgba(56, 189, 248, 0.32);
+  --color-accent-glow-soft: rgba(37, 99, 235, 0.18);
+  --shadow-glass: 0 12px 40px rgba(24, 34, 48, 0.1);
+  --shadow-glow: 0 0 0 1px rgba(56, 189, 248, 0.2), 0 0 28px rgba(56, 189, 248, 0.18);
+}
